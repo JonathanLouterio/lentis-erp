@@ -16,7 +16,8 @@ Base: `main` em `56859e8ae8e67d58e5457a9627f976352292416f`.
 
 Este pacote prepara a publicação. Nenhum serviço foi criado ou contratado.
 O desenvolvimento local continua com `config.settings` e Vite, como antes.
-Não há PWA, service worker ou operação offline nesta etapa.
+Base PWA instalada com manifesto e icones 192/512; abre em janela propria.
+Sem service worker ou cache offline nesta etapa.
 
 ## Aplicação no VS Code
 
@@ -160,9 +161,9 @@ O container não deve ficar diretamente exposto à internet sem esse proxy.
   de liberar dados reais. Os backups locais existentes continuam separados.
 - A homologação ainda não é liberação para produção. Antes do uso real, revisar
   proteção contra tentativas repetidas de login, logs/monitoramento, recuperação
-  do banco e comportamento nos aparelhos efetivamente usados.
-- PWA instalável é uma próxima etapa. Operação offline exige regras próprias para
-  sincronização, estoque e pagamentos; não é ativada apenas por instalar um ícone.
+- A PWA pode ser instalada por navegador compativel em HTTPS (ou localhost).
+  O Lentis exige conexao ativa com a API; cache offline e sincronizacao de
+  estoque e pagamentos ficam fora desta etapa.
 
 ## Verificações realizadas
 
