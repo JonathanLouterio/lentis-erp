@@ -1,0 +1,25 @@
+{
+  "id": "/",
+  "name": "Lentis ERP",
+  "short_name": "Lentis",
+  "description": "Sistema de gestão Lentis ERP",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7f5fb",
+  "theme_color": "#863bff",
+  "icons": [
+    {
+      "src": "./lentis-pwa-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./lentis-pwa-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
